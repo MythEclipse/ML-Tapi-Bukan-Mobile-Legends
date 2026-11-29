@@ -21,7 +21,7 @@ click==8.5.1
 comm==0.2.3
 contourpy==1.4.0
 cuda-bindings==13.5.0
-cuda-pathfinder==1.8.6
+cuda-pathfinder==1.9.1
 cycler==0.12.1
 datasets==5.2.0
 dateparser==1.5.0
