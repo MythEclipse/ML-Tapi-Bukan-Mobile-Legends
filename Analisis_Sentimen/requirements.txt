@@ -11,7 +11,7 @@ asttokens==3.0.2
 astunparse==1.6.3
 async-lru==2.4.0
 attrs==26.1.0
-babel==2.18.0
+babel==2.19.0
 beautifulsoup4==4.15.0
 bleach==6.4.0
 certifi==2026.10.23
