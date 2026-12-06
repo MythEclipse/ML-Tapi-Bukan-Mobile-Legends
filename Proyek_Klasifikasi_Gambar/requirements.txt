@@ -135,7 +135,7 @@ optree==0.20.0
 orbax-checkpoint==0.12.9
 orbax-export==0.0.8
 overrides==7.7.0
-packaging==26.3
+packaging==26.4
 pandas==3.1.1
 pandocfilters==1.5.1
 parso==0.8.7
